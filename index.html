@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Osmanlı Arşivleri – İstanbul, 1884</title>
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background-color: #f5f0e1;
+    color: #333;
+    margin: 40px;
+  }
+  header {
+    text-align: center;
+    border-bottom: 2px solid #aaa;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+  }
+  h1 {
+    font-size: 2em;
+    color: #5a3e36;
+  }
+  p {
+    line-height: 1.8;
+    font-size: 1.1em;
+  }
+  footer {
+    margin-top: 60px;
+    font-size: 0.9em;
+    color: #777;
+    text-align: center;
+  }
+  #secret {
+    font-family: monospace;
+    font-size: 0.9em;
+    color: #999;
+    margin-top: 20px;
+    user-select: text;
+    border-top: 1px dotted #ccc;
+    padding-top: 10px;
+  }
+  button {
+    display: block;
+    margin: 30px auto 0;
+    padding: 8px 16px;
+    font-size: 1em;
+    cursor: pointer;
+    border: 1px solid #888;
+    background-color: #f0ead8;
+    color: #5a3e36;
+    border-radius: 4px;
+  }
+  button:hover {
+    background-color: #e6dfca;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Osmanlı Arşivleri – İstanbul, 1884</h1>
+</header>
+
+<main>
+  <p>
+    Bu belgeler, 19. yüzyılın son çeyreğinde Osmanlı topraklarında yaşayan düşünürlerin ve sanatçıların
+    günlük notlarını içermektedir. Bazı satırlar, anlamı sadece dikkatli okuyanlara açılan gizemli ifadeler taşır.
+  </p>
+  <p>
+    Arşivdeki belgeleri dikkatle inceleyiniz ve eski el yazmalarında gizlenmiş mesajları keşfetmeye çalışınız.
+  </p>
+
+  <button onclick="document.getElementById('secret').style.display='block'; this.style.display='none';">
+    Gizli Mesajı Göster
+  </button>
+
+  <p id="secret" style="display:none;">
+    SGVyIGl6IHPDvHLDvGzDvHJzZSBiaXIga2FwxLEgYcOnYXI7IMO2bmVtbGkgb2xhbiBnw7ZybWVrIGRlxJ9pbCwgZ8O2cm1leWkgYmlsbWVrdGlyLgo=
+  </p>
+</main>
+
+<footer>
+  © 1884 Osmanlı Arşivleri
+</footer>
+</body>
+</html>
